@@ -108,13 +108,17 @@ listaSeries = ["One Piece", "Given", "Slam Dunk", "Chavo del 8", "The Big bang T
 
 # list.append(valor): añade un valor al final de la lista.
 listaSeries.append("Firefly Wedding"):
+serieliminada = listaSeries.pop(3)
+ultimaSerie = listaSeries
+print(serieliminada)
 print(listaSeries)
+#Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
 # list.pop(índice): elimina un valor en la posición dada. Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
 listaSeries.pop()
 print(listaSeries)
 # list.index(valor): devuelve el índice (posición) del valor dado si existe en la lista y genera un error si no existe.
-listaSeries.index()
-print(listaSeries)
+print("El índice de The Simpsons es:", listaSeries.index("The Simpsons"))
+
 # list.reverse(): invierte el orden de los elementos, en su lugar.*
 listaSeries.reverse()
 print(listaSeries)
